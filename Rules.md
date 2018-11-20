@@ -1,10 +1,3 @@
-##  VIDEO REFERENCE:
-https://www.youtube.com/watch?v=9Fd0WUaTHZU
-
-##  TEXT REFERENCE:
-THE PACK
-The standard 52-card pack is used.
-
 ### OBJECT OF THE GAME:
 The goal is to be the first player to get rid of all the cards in his hand.
 
@@ -26,3 +19,10 @@ Starting to the dealer’s left, each player must place one card face up on the 
 **_If unable to play_**, cards are drawn from the top of the stock until a play is possible, or until the stock is exhausted. If unable to play when the stock is exhausted, the player must pass. A player may draw from the stock, even though there may be a playable card in the player’s hand.
 
 **All eights are wild**! That is, an eight may be played at any time in turn, and the player need only specify a suit for it (but never a number). The next player must play either a card of the specified suit or an eight.
+
+**VIDEO REFERENCE:**
+https://www.youtube.com/watch?v=9Fd0WUaTHZU
+
+**TEXT REFERENCE:**
+THE PACK
+The standard 52-card pack is used.
