@@ -24,5 +24,4 @@ Starting to the dealer’s left, each player must place one card face up on the 
 https://www.youtube.com/watch?v=9Fd0WUaTHZU
 
 **TEXT REFERENCE:**
-THE PACK
-The standard 52-card pack is used.
+https://www.bicyclecards.com/how-to-play/crazy-eights/
