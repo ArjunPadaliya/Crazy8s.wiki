@@ -1,24 +1,24 @@
-# VIDEO REFERENCE:
+##  VIDEO REFERENCE:
 https://www.youtube.com/watch?v=9Fd0WUaTHZU
 
-# TEXT REFERENCE:
+##  TEXT REFERENCE:
 THE PACK
 The standard 52-card pack is used.
 
-## OBJECT OF THE GAME:
+### OBJECT OF THE GAME:
 The goal is to be the first player to get rid of all the cards in his hand.
 
-## CARD VALUES/SCORING:
+### CARD VALUES/SCORING:
 The player who is the first to have no cards left wins the game. The winning player collects from each other player the value of the cards remaining in that player’s hand as follows:
 Each eight = 50 points
 Each K, Q, J or 10 = 10 points
 Each ace = 1 point
 Each other card is the pip value
 
-## THE DEAL:
+### THE DEAL:
 Deal 5 cards one at a time, face down, beginning with the player to the left. The balance of the pack is placed face down in the center of the table and forms the stock. The dealer turns up the top card and places it in a separate pile; this card is the “starter.” If an eight is turned, it is buried in the middle of the pack and the next card is turned.
 
-## The Play:
+### The Play:
 Starting to the dealer’s left, each player must place one card face up on the starter pile. Each card played (other than an eight) must match the card showing on the starter pile, either in suit or in denomination.
 
 **_Example:_** If the Q of Clubs is the starter, any club may be played on it or any Queen.
