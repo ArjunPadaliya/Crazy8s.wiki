@@ -1,1 +1,1 @@
-Welcome to the Crazy8s-with-Gambling wiki!
+# Welcome to the Crazy-8's  With Gambling Wiki!
